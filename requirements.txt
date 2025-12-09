@@ -1,0 +1,5 @@
+Python 3.9+ 
+✅ pip install crewai
+✅ pip install python-dotenv
+✅ pip install litellm
+✅ pip install pydantic
